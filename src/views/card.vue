@@ -18,6 +18,7 @@ export default {
       age: 23,
       university: "Kasetsart University",
       major: "Computer Engineering",
+      sport:'sdfsd'
     };
   },
 };
